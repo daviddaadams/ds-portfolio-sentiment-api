@@ -1,0 +1,101 @@
+review_id,product_category,review_text,rating
+1,Electronics,"This phone is absolutely amazing! The camera quality is outstanding and the battery lasts all day.",5
+2,Books,"Couldn't put this book down. The plot twists kept me engaged until the very end.",5
+3,Electronics,"The worst purchase I've ever made. Stopped working after just two weeks.",1
+4,Home & Kitchen,"Exactly what I needed. Good quality for the price.",4
+5,Clothing,"The fabric feels cheap and the sizing is completely off. Very disappointed.",2
+6,Electronics,"Decent headphones for the price, but the bass could be better.",3
+7,Books,"This book changed my perspective on life. Highly recommend to everyone!",5
+8,Toys,"My kids absolutely love this toy! Great quality and keeps them entertained for hours.",5
+9,Electronics,"The laptop is fast and sleek, but it gets quite hot during intensive tasks.",3
+10,Home & Kitchen,"Perfect coffee maker! Makes delicious coffee every morning.",5
+11,Clothing,"Love the design, but it shrank after the first wash. Size up!",3
+12,Electronics,"Total waste of money. The sound quality is terrible and it's uncomfortable to wear.",1
+13,Books,"Boring and predictable. I expected much more from this highly-rated book.",2
+14,Sports,"Great running shoes! Very comfortable and provide excellent support.",5
+15,Electronics,"The tablet works well but the screen quality is mediocre.",3
+16,Home & Kitchen,"This blender is powerful and easy to clean. Best purchase this year!",5
+17,Beauty,"The cream caused a breakout on my sensitive skin. Not recommended.",1
+18,Electronics,"Outstanding gaming laptop! Handles all my games at max settings.",5
+19,Books,"Well-written and informative. A must-read for anyone interested in the topic.",4
+20,Clothing,"The jeans fit perfectly and the denim quality is excellent.",5
+21,Toys,"The toy broke within a day. Very poor quality for the price.",1
+22,Electronics,"Good smartwatch but the battery life is disappointing.",3
+23,Home & Kitchen,"The vacuum cleaner is powerful but very loud and heavy.",3
+24,Beauty,"This makeup stays on all day! Absolutely love the shade range.",5
+25,Sports,"Comfortable yoga mat with great cushioning. Highly recommend!",5
+26,Books,"The writing style is dull and the story drags on forever.",2
+27,Electronics,"The speaker sounds amazing! Crystal clear audio with deep bass.",5
+28,Clothing,"Poor stitching quality. Came apart after just a few wears.",1
+29,Home & Kitchen,"The knife set is sharp and well-balanced. Professional quality!",5
+30,Electronics,"The camera is good but the interface is confusing and not user-friendly.",3
+31,Books,"Captivating story with well-developed characters. Couldn't ask for more!",5
+32,Toys,"Safe for kids and very educational. Great learning tool!",5
+33,Beauty,"The lipstick color is beautiful but it dries out my lips.",3
+34,Electronics,"Terrible customer service and the product arrived damaged.",1
+35,Sports,"The tennis racket has great control and power. Perfect for intermediate players.",4
+36,Home & Kitchen,"The pan heats unevenly and food sticks despite being non-stick.",2
+37,Clothing,"Stylish and comfortable sneakers. Get tons of compliments!",5
+38,Electronics,"The router constantly disconnects. Very frustrating experience.",1
+39,Books,"Insightful and thought-provoking. Made me see things differently.",5
+40,Home & Kitchen,"The toaster works fine but takes longer than expected to toast bread.",3
+41,Beauty,"Amazing results! My skin has never looked better.",5
+42,Sports,"The dumbbells are solid and durable. Great for home workouts.",5
+43,Electronics,"The monitor has excellent color accuracy and resolution.",5
+44,Clothing,"The dress looks nothing like the picture. Very misleading.",1
+45,Books,"Good read but nothing groundbreaking. Worth borrowing from library.",3
+46,Toys,"The puzzle is challenging and fun. Great quality pieces.",4
+47,Electronics,"The keyboard feels premium and the typing experience is excellent.",5
+48,Home & Kitchen,"The cookware set is beautiful but scratches easily.",3
+49,Beauty,"The perfume smells cheap and doesn't last long.",2
+50,Sports,"Excellent resistance bands! Versatile and durable.",5
+51,Electronics,"The mouse is ergonomic and responsive. Perfect for long work sessions.",5
+52,Books,"The author's research is impressive. Very detailed and informative.",4
+53,Clothing,"The shirt fits well but the color faded after washing.",3
+54,Home & Kitchen,"Love this air fryer! Makes healthy cooking so easy.",5
+55,Electronics,"The webcam quality is poor in low light conditions.",2
+56,Toys,"The building blocks are creative and my son plays with them daily.",5
+57,Beauty,"This serum made my skin breakout. Complete waste of money.",1
+58,Sports,"The yoga blocks are sturdy and help improve my practice.",4
+59,Electronics,"Amazing picture quality! The 4K display is stunning.",5
+60,Books,"The pacing is too slow and the ending was disappointing.",2
+61,Clothing,"Perfect fit and great fabric quality. Will definitely buy more!",5
+62,Home & Kitchen,"The mixer is powerful but quite noisy during operation.",3
+63,Electronics,"The charger stopped working after a month. Very poor quality.",1
+64,Beauty,"The foundation matches my skin tone perfectly. Lasts all day!",5
+65,Sports,"The golf clubs improved my game significantly. Worth the investment!",5
+66,Books,"A masterpiece! One of the best books I've read this year.",5
+67,Electronics,"The external hard drive is fast and reliable. Great storage solution.",5
+68,Clothing,"The sweater is cozy and warm. Perfect for winter!",5
+69,Toys,"The doll's hair falls out easily. Not very durable.",2
+70,Home & Kitchen,"This pressure cooker saves so much time! Highly recommend.",5
+71,Electronics,"The fitness tracker is inaccurate and uncomfortable to wear.",2
+72,Beauty,"The shampoo made my hair soft and shiny. Love the scent!",5
+73,Sports,"The basketball has great grip and bounce. Perfect for outdoor courts.",4
+74,Books,"Engaging memoir with valuable life lessons. Very inspiring!",5
+75,Electronics,"The smart home device keeps disconnecting from WiFi.",2
+76,Clothing,"The jacket is lightweight yet warm. Perfect for spring weather.",4
+77,Home & Kitchen,"The dish rack is flimsy and doesn't hold much.",2
+78,Beauty,"This face mask is refreshing and makes my skin glow!",5
+79,Electronics,"Excellent noise cancellation! Can't hear anything when these are on.",5
+80,Sports,"The swim goggles leak and fog up constantly.",1
+81,Books,"The translation is awkward and loses the original charm.",2
+82,Clothing,"The socks are comfortable and don't slip down. Great quality!",4
+83,Home & Kitchen,"The rice cooker makes perfect rice every time. So convenient!",5
+84,Electronics,"The battery life is shorter than advertised. Disappointing.",3
+85,Toys,"Educational and entertaining! My daughter learns while playing.",5
+86,Beauty,"The nail polish chips within a day. Not worth it.",1
+87,Sports,"The camping tent is spacious and easy to set up. Love it!",5
+88,Electronics,"The graphics card performance exceeded my expectations!",5
+89,Books,"Predictable plot with one-dimensional characters.",2
+90,Clothing,"The leggings are stretchy and comfortable for workouts.",4
+91,Home & Kitchen,"The wine glasses are elegant but very fragile.",3
+92,Beauty,"This moisturizer is too greasy for my oily skin.",2
+93,Electronics,"The drone is easy to fly and captures amazing aerial footage.",5
+94,Sports,"The protein powder tastes awful despite good reviews.",1
+95,Books,"Beautifully written with a powerful message. Unforgettable!",5
+96,Clothing,"The belt broke after wearing it twice. Terrible quality.",1
+97,Home & Kitchen,"The slow cooker is reliable and makes delicious meals.",5
+98,Electronics,"The scanner works well but the software is clunky.",3
+99,Beauty,"This highlighter gives the perfect glow! My makeup staple.",5
+100,Sports,"The hiking boots are comfortable and waterproof. Great for trails!",5
